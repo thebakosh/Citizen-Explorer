@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citizen Explorer</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Global Citizen Explorer</h1>
+        <button id="load-user">Get Random User</button>
+        <div id="user-info" class="user-info hidden">
+            <div class="profile-card">
+                <img id="profile-picture" src="" alt="Profile Picture" class="profile-img">
+                <div class="info">
+                    <p><strong>Name:</strong> <span id="user-name"></span></p>
+                    <p><strong>Gender:</strong> <span id="user-gender"></span></p>
+                    <p><strong>Age:</strong> <span id="user-age"></span></p>
+                    <p><strong>Date of Birth:</strong> <span id="user-dob"></span></p>
+                    <p><strong>Location:</strong> <span id="user-location"></span></p>
+                    <p><strong>Full Address:</strong> <span id="user-address"></span></p>
+                </div>
+            </div>
+            <div class="country-exchange-info">
+                <div class="country-info">
+                    <h2>Country Information</h2>
+                    <p><strong>Country Name:</strong> <span id="country-name"></span></p>
+                    <p><strong>Capital:</strong> <span id="capital"></span></p>
+                    <p><strong>Languages:</strong> <span id="languages"></span></p>
+                    <p><strong>Currency:</strong> <span id="currency"></span></p>
+                    <img id="flag" src="" alt="Country Flag" class="country-flag">
+                </div>
+                <div class="exchange-rates">
+                    <h2>Exchange Rates</h2>
+                    <p><strong>USD:</strong> <span id="usd-rate"></span></p>
+                    <p><strong>KZT:</strong> <span id="kzt-rate"></span></p>
+                </div>
+            </div>
+            <div class="news">
+                <h2>News:</h2>
+                <div class="news-list" id="news-list"></div>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+            <p>Produced by Kuanysh Baktiyar</p>
+            <p class="footer-info">Astana IT University</p>
+        </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
